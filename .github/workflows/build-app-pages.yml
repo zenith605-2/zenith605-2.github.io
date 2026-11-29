@@ -36,7 +36,10 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      # 표준 라이브러리만 쓴다 — 설치할 게 없다
+      # 공유 카드 그림(og_card.py, 2026-11-29)에 Pillow 와 한중일 글꼴이 필요하다.
+      # 없으면 build.py 는 그대로 돌고, 카드가 없는 앱만 예전 아이콘 카드로 나간다.
+      - run: pip install Pillow==11.3.0
+      - run: sudo apt-get install -y --no-install-recommends fonts-noto-cjk
       - run: python build.py
       - name: commit if changed
         run: |

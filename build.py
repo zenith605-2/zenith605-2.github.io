@@ -12,6 +12,7 @@ import html
 import io
 import datetime
 import kw_pages
+import og_card
 import json
 import re
 import os
@@ -312,6 +313,14 @@ def _page(a, others=()):
     # 앱 주인이 쓴 긴 설명 — 페이지마다 다른 유일한 본문이라 검색에 보이게 싣는다
     long_desc = (a.get('long_description') or '').strip()[:3000]
     looking = bool(a.get('recruiting')) and not a.get('released_at')
+    if a.get('_og_card'):
+        og_image_tags = (f'<meta property="og:image" content="{SITE}/a/{e(pkg)}/og.png?v={a["_og_card"]}">\n'
+                         '<meta property="og:image:width" content="1200">\n'
+                         '<meta property="og:image:height" content="630">\n'
+                         '<meta name="twitter:card" content="summary_large_image">')
+    else:
+        og_image_tags = (f'<meta property="og:image" content="{e(icon) if icon else SITE + "/img/og-en.png"}">\n'
+                         '<meta name="twitter:card" content="summary">')
     # 네이버(한국어 검색)에 제목이 영어로만 나와서 한국어를 앞에 둔다 (11/27 사용자 요청)
     headline = (f'{name} — 비공개 테스터 모집 · closed testers' if looking
                 else f'{name} — 안드로이드 앱 · Android app')
@@ -548,6 +557,8 @@ def _page(a, others=()):
 <meta name="description" content="{e(meta_desc)}">
 <link rel="canonical" href="{SITE}/a/{e(pkg)}/">
 {robots}
+<!-- 2026-11-29: 큰 카드(og.png, og_card.py)가 있으면 summary_large_image 로 바꾼다.
+     디스코드에서 작은 아이콘 칸으로만 나와서 — 그림 속 주인공은 여전히 그 앱이다. -->
 <!-- 공유 미리보기 카드 (2026-09-21). 앱에서 [모집 글 공유]를 누르면 이
      주소 하나만 나간다 — 카톡·디스코드가 이 태그로 카드를 만든다. 우리 홍보가
      아니라 그 앱이 주인공이어야 해서 제목은 앱 이름, 썸네일은 앱 아이콘이다.
@@ -557,8 +568,7 @@ def _page(a, others=()):
 <meta property="og:url" content="{SITE}/a/{e(pkg)}/">
 <meta property="og:title" content="{e(name)}">
 <meta property="og:description" content="비공개 테스트 참여 · 그룹 가입 → 옵트인 → 설치 | Join the closed test">
-<meta property="og:image" content="{e(icon) if icon else SITE + '/img/og-en.png'}">
-<meta name="twitter:card" content="summary">
+{og_image_tags}
 <link rel="stylesheet" href="/assets/app.css?v={CACHE_V}">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
@@ -888,6 +898,12 @@ def main():
         d = os.path.join(BASE, 'a', pkg)
         os.makedirs(d, exist_ok=True)
         others = [o for o in recruiting if o.get('package_name') != pkg][:4]
+        mode = ('released' if a.get('released_at')
+                else 'join' if a.get('recruiting') else 'tested')
+        if og_card.make_card(a.get('icon_url') or '', a.get('name') or '', d, mode):
+            # 카드 내용이 바뀌면 주소도 바뀌게 — 디스코드는 그림을 오래 캐시한다
+            kp = os.path.join(d, 'og.key')
+            a['_og_card'] = open(kp).read()[:8] if os.path.exists(kp) else '1'
         with open(os.path.join(d, 'index.html'), 'w', encoding='utf-8',
                   newline='') as f:
             f.write(page(a, others))
