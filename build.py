@@ -758,6 +758,17 @@ def post_body(content, images):
     return '\n  '.join(out)
 
 
+# 게시판 글도 앱 페이지와 같은 기준 (2026-11-30). 사이트맵 159개 중 절반이 본문 몇 줄이라
+# 사이트 전체가 얇아 보인다 — 색인 21 / 크롤링됨-색인 안 됨 140. 짧은 글은 noindex,follow 로 두고
+# 사이트맵에서 뺀다. 주소·링크는 그대로라 게시판에서는 똑같이 열린다.
+POST_RICH_MIN = 300
+
+
+def post_rich(row):
+    plain = re.sub(r'\[img\d+\]', ' ', row.get('content') or '')
+    return len(re.sub(r'\s+', ' ', plain).strip()) >= POST_RICH_MIN
+
+
 def post_page(row):
     e = html.escape
     title = row.get('title') or ''
@@ -794,6 +805,7 @@ def post_page(row):
 <title>{e(title)} | ACT Party</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{SITE}{canon}">
+{'' if post_rich(row) else '<meta name="robots" content="noindex,follow">'}
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 {og_img}
@@ -885,7 +897,7 @@ def main():
             f.write(post_page(row))
     # 정본이 가이드 쪽인 글은 사이트맵에 안 올린다 — 올려 두고 canonical 로
     # 다른 데를 가리키면 구글에 앞뒤가 안 맞는 말을 하는 셈이다.
-    urls += [f'{SITE}{post_path(r)}' for r in rows if not same_as(r)]
+    urls += [f'{SITE}{post_path(r)}' for r in rows if not same_as(r) and post_rich(r)]
 
     app_urls = []
     prune_apps({a['package_name'] for a in listed})

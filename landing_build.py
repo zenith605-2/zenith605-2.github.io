@@ -139,9 +139,9 @@ def p_12(lang):
     g = lambda n: guide(lang, n)
     return {
         'ko': dict(
-            title='구글 플레이 테스터 12명, 어떻게 구하나 — 비공개 테스트 14일 통과법 | ACT Party',
+            title='구글 비공개 테스트 12명, 어떻게 구하나 — 14일 통과법 | ACT Party',
             desc='새 개발자 계정은 테스터 12명이 14일 동안 비공개 테스트에 참여해야 출시할 수 있습니다. 구글이 알려주지 않는 테스터 구하는 법과, 개발자끼리 무료로 교환하는 방법.',
-            h1='구글 플레이 테스터 12명, 어디서 구하나',
+            h1='구글 비공개 테스트 12명, 어디서 구하나',
             sub='새 개발자 계정이 처음 만나는 벽 — 그리고 그 벽을 넘는 세 가지 길',
             body=f'''
 <p>2023년 11월부터 새로 만든 개인 개발자 계정은 앱을 바로 출시할 수 없습니다.
@@ -196,9 +196,9 @@ def p_12(lang):
             cta=f'<b>ACT Party</b>에는 지금 테스터를 찾는 앱이 항상 20~40개 올라와 있습니다. 내 앱을 등록하고 하나 골라 시작하면 됩니다. <a href="/">보드 보기</a> · <a href="{STORE}">앱 받기</a>',
         ),
         'en': dict(
-            title='How to get 12 testers for Google Play closed testing (the 14-day rule) | ACT Party',
+            title='12 testers for 14 days, free — Google Play closed testing | ACT Party',
             desc='New Google Play developer accounts need 12 testers opted in for 14 days before they can publish. Where those testers actually come from, and how developers trade tests for free.',
-            h1='Where to find 12 testers for Google Play',
+            h1='12 testers for 14 days, for free',
             sub='The first wall a new developer account hits — and three ways over it',
             body=f'''
 <p>Since November 2023 a new personal developer account cannot publish straight

@@ -99,7 +99,7 @@ PAGES = [
                 '게시 뒤 몇 시간 안에 테스터 기기가 자동 업데이트'],
          more=[('https://support.google.com/googleplay/android-developer/answer/9845334?hl=ko', '구글: 공개·비공개·내부 테스트 설정'),
                ('https://support.google.com/googleplay/android-developer/answer/14151465?hl=ko', '구글: 새 개인 계정 테스트 요구사항'),
-               ('/ko/closed-test-14-days.html', '비공개 테스트 14일')]),
+               ('/ko/closed-testing-14-days.html', '비공개 테스트 14일')]),
     # ── English ──
     dict(path='/12-testers-14-days-free.html', lang='en', alt='/ko/google-closed-test-12-testers.html',
          title='12 testers for 14 days, free — Google Play closed testing | ACT Party',
@@ -172,12 +172,31 @@ STYLE = """<style>
 </style>"""
 
 
+# 같은 검색어를 노리는 얇은 페이지는 대표 페이지로 보낸다 (2026-11-30). 서치 콘솔에서 이 페이지들과
+# 대표 페이지가 둘 다 "크롤링됨 - 색인 안 됨"이었다 — 비슷한 페이지 둘보다 두꺼운 하나가 낫다.
+# 주소는 살려 두고(0초 새로고침 + canonical) 사이트맵·링크 목록에서 뺀다.
+MOVED = {
+    '/ko/google-closed-test-12-testers.html': '/ko/google-play-12-testers.html',
+    '/ko/closed-test-14-days.html': '/ko/closed-testing-14-days.html',
+    '/ko/closed-tester-recruit.html': '/ko/find-android-app-testers.html',
+    '/12-testers-14-days-free.html': '/google-play-12-testers.html',
+    '/closed-testing-requirements.html': '/guides/what-google-checks.html',
+}
+
+
+def redirect(to):
+    return ('<!DOCTYPE html><html><head><meta charset="utf-8">'
+            f'<link rel="canonical" href="{SITE}{to}">'
+            f'<meta http-equiv="refresh" content="0; url={to}">'
+            f'<title>ACT Party</title></head><body><a href="{to}">{SITE}{to}</a></body></html>\n')
+
+
 def render(p):
     lang, t = p['lang'], T[p['lang']]
     board = KO_BOARD if lang == 'ko' else EN_BOARD
     guides = '/ko/guides/' if lang == 'ko' else '/guides/'
     alts = ''
-    if p.get('alt'):
+    if p.get('alt') and p['alt'] not in MOVED:
         other = 'en' if lang == 'ko' else 'ko'
         alts = (f'<link rel="alternate" hreflang="{lang}" href="{SITE}{p["path"]}">\n'
                 f'<link rel="alternate" hreflang="{other}" href="{SITE}{p["alt"]}">\n')
@@ -244,11 +263,12 @@ def write_all(base):
         fp = os.path.join(base, *p['path'].strip('/').split('/'))
         os.makedirs(os.path.dirname(fp), exist_ok=True)
         with open(fp, 'w', encoding='utf-8', newline='') as f:
-            f.write(render(p))
-        out.append(p['path'])
+            f.write(redirect(MOVED[p['path']]) if p['path'] in MOVED else render(p))
+        if p['path'] not in MOVED:
+            out.append(p['path'])
     return out
 
 
 def links(lang):
     """보드 페이지 아래에 거는 검색어 페이지 링크"""
-    return [(p['path'], p['h1']) for p in PAGES if p['lang'] == lang]
+    return [(p['path'], p['h1']) for p in PAGES if p['lang'] == lang and p['path'] not in MOVED]
