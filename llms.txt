@@ -1,0 +1,56 @@
+# ACT Party
+
+> ACT Party is a free Android app and website where developers test each other's apps to fill the 12 testers Google Play requires for a closed test. The Android app records which days a tester opened the app from Android usage stats, so no screenshots or forms are needed.
+
+Background: Google Play personal developer accounts created after 13 November 2023 need 12 testers opted in to a closed test for 14 days in a row before they can apply for production access.
+
+How a trade runs:
+1. Register your app with an opt-in link or package name.
+2. Offer a trade from the board, or accept one that came to your app.
+3. Join the other developer's group, opt in, and install their app.
+4. Open it once a day for 14 days. The app records each day automatically.
+5. When the period ends and you did not uninstall, the trade counts as finished.
+
+What ACT Party is not: it does not sell testers. There are no paid features.
+
+- Android app (Google Play): https://play.google.com/store/apps/details?id=kr.testerparty.tester_party
+- Website: https://actparty.app/
+- Languages: English, Korean, Japanese, Simplified Chinese, Traditional Chinese
+
+## Main pages
+
+- [What is ACT Party](https://actparty.app/how.html): features and how a trade works
+- [App board](https://actparty.app/): Android apps looking for closed testers right now
+- [Launched apps](https://actparty.app/launched.html): apps that finished closed testing and reached production
+- [Developer board](https://actparty.app/community.html): questions, tips and launch stories from developers
+- [Link check](https://actparty.app/check.html): check whether a closed test opt-in link and Google Group are reachable
+- [Closed testing calculator](https://actparty.app/closed-testing-calculator.html): when 12 testers reach 14 days
+
+## Guides
+
+- [Guides index](https://actparty.app/guides/)
+- [What Google actually checks (12 testers, 14 days)](https://actparty.app/guides/what-google-checks.html)
+- [Register an app and run your first closed test](https://actparty.app/guides/closed-test-setup.html)
+- [Fix the Google Group for your closed test](https://actparty.app/guides/google-group.html)
+- [App not available on the opt-in page](https://actparty.app/guides/app-not-available.html)
+- [Not available in your country](https://actparty.app/guides/country-availability.html)
+- [The six screens that stop a closed test](https://actparty.app/guides/blocked-screens.html)
+- [Closed test troubleshooting](https://actparty.app/guides/troubleshooting.html)
+- [Why testers disappear during closed testing](https://actparty.app/guides/why-testers-drop.html)
+- [Daily opens: numbers from 48 closed tests](https://actparty.app/guides/daily-opens-data.html)
+- [The 9 questions in the Play production form](https://actparty.app/guides/production-form.html)
+- [Testing a paid app](https://actparty.app/guides/paid-app-testing.html)
+- [How to swap closed tests](https://actparty.app/guides/test-swap.html)
+
+## Comparisons and data
+
+- [Closed testing vs internal testing](https://actparty.app/closed-testing-vs-internal-testing.html)
+- [How to find testers for your Android app](https://actparty.app/find-android-app-testers.html)
+- [Closed testing service vs developer swap](https://actparty.app/closed-testing-service.html)
+- [What 1,862 real test runs look like](https://actparty.app/android-closed-testing-data.html)
+- [What the 14 days actually look like](https://actparty.app/closed-testing-14-days.html)
+
+## Optional
+
+- [Privacy policy](https://actparty.app/privacy.html)
+- [Terms of service](https://actparty.app/terms.html)
