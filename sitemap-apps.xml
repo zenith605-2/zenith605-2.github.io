@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://actparty.app/a/ph.akinnto.sariapp/</loc></url>
   <url><loc>https://actparty.app/a/com.khan2631.tugwar/</loc></url>
   <url><loc>https://actparty.app/a/fr.quizorama.app/</loc></url>
   <url><loc>https://actparty.app/a/io.targetops.commitmatch/</loc></url>
@@ -7,9 +8,9 @@
   <url><loc>https://actparty.app/a/com.nightapothecary.app/</loc></url>
   <url><loc>https://actparty.app/a/ro.phiengine/</loc></url>
   <url><loc>https://actparty.app/a/uk.magicgames.enchanted.android/</loc></url>
+  <url><loc>https://actparty.app/a/com.khan2631.bossrush/</loc></url>
   <url><loc>https://actparty.app/a/com.khan2631.sumbisori.paid/</loc></url>
   <url><loc>https://actparty.app/a/com.khan2631.dungeonbreaker/</loc></url>
-  <url><loc>https://actparty.app/a/com.khan2631.bossrush/</loc></url>
   <url><loc>https://actparty.app/a/com.rekluzlabs.vaultcuisine/</loc></url>
   <url><loc>https://actparty.app/a/com.notchaura.app/</loc></url>
   <url><loc>https://actparty.app/a/com.elokrypton.focusdiamond/</loc></url>
@@ -75,10 +76,10 @@
   <url><loc>https://actparty.app/a/studio.focus.hair/</loc></url>
   <url><loc>https://actparty.app/a/com.always.seedwright/</loc></url>
   <url><loc>https://actparty.app/a/com.fastflow.ai/</loc></url>
+  <url><loc>https://actparty.app/a/com.budanoffgames.moleshift/</loc></url>
   <url><loc>https://actparty.app/a/com.slowi.miaclassroom/</loc></url>
   <url><loc>https://actparty.app/a/com.hhplay.puzzlekingdom/</loc></url>
   <url><loc>https://actparty.app/a/com.skyguardians.matchpower/</loc></url>
-  <url><loc>https://actparty.app/a/com.budanoffgames.moleshift/</loc></url>
   <url><loc>https://actparty.app/a/app.iron/</loc></url>
   <url><loc>https://actparty.app/a/eu.cognision.spiritcompass/</loc></url>
   <url><loc>https://actparty.app/a/com.petekmind.app/</loc></url>
@@ -105,7 +106,6 @@
   <url><loc>https://actparty.app/a/com.uagi.app/</loc></url>
   <url><loc>https://actparty.app/a/com.ndcmlab.mintalk/</loc></url>
   <url><loc>https://actparty.app/a/com.dengankarya.spendly/</loc></url>
-  <url><loc>https://actparty.app/a/com.frailescitystudios.mindlock/</loc></url>
   <url><loc>https://actparty.app/a/com.amaryth.lifesim/</loc></url>
   <url><loc>https://actparty.app/a/com.kayabaduk.baduk1dan/</loc></url>
   <url><loc>https://actparty.app/a/com.app.wasgibbetzuessen/</loc></url>
@@ -119,12 +119,12 @@
   <url><loc>https://actparty.app/a/com.danbistudio.blackout/</loc></url>
   <url><loc>https://actparty.app/a/com.momkeeper.app/</loc></url>
   <url><loc>https://actparty.app/a/com.ncgames.hawkerheat/</loc></url>
-  <url><loc>https://actparty.app/a/com.zohaib.mindwise/</loc></url>
   <url><loc>https://actparty.app/a/com.zohaib.testtayyar/</loc></url>
-  <url><loc>https://actparty.app/a/com.zohaib.dastan/</loc></url>
-  <url><loc>https://actparty.app/a/com.zohaib.quickreelmaker/</loc></url>
-  <url><loc>https://actparty.app/a/com.zohaib.beautycamera/</loc></url>
   <url><loc>https://actparty.app/a/com.zohaib.simplemoneymanager/</loc></url>
+  <url><loc>https://actparty.app/a/com.zohaib.beautycamera/</loc></url>
+  <url><loc>https://actparty.app/a/com.zohaib.mindwise/</loc></url>
+  <url><loc>https://actparty.app/a/com.zohaib.quickreelmaker/</loc></url>
+  <url><loc>https://actparty.app/a/com.zohaib.dastan/</loc></url>
   <url><loc>https://actparty.app/a/com.olympusoverstuffed.game/</loc></url>
   <url><loc>https://actparty.app/a/com.bampado.app/</loc></url>
   <url><loc>https://actparty.app/a/com.bdslabs.roadcopilot/</loc></url>
@@ -140,6 +140,7 @@
   <url><loc>https://actparty.app/a/com.phoneplus.dialer/</loc></url>
   <url><loc>https://actparty.app/a/com.studiojh.dailyfocus/</loc></url>
   <url><loc>https://actparty.app/a/com.krish.doomlog/</loc></url>
+  <url><loc>https://actparty.app/a/com.frailescitystudios.mindlock/</loc></url>
   <url><loc>https://actparty.app/a/com.logiccraftstudio.subsniper/</loc></url>
   <url><loc>https://actparty.app/a/com.hadin.orbitbreach/</loc></url>
   <url><loc>https://actparty.app/a/dev.macdroid.app/</loc></url>
@@ -148,8 +149,8 @@
   <url><loc>https://actparty.app/a/com.offbeat.game/</loc></url>
   <url><loc>https://actparty.app/a/com.nfix.potato/</loc></url>
   <url><loc>https://actparty.app/a/app.pairrun/</loc></url>
-  <url><loc>https://actparty.app/a/com.harusepan.memoryplay/</loc></url>
   <url><loc>https://actparty.app/a/com.naljahanune.date/</loc></url>
+  <url><loc>https://actparty.app/a/com.harusepan.memoryplay/</loc></url>
   <url><loc>https://actparty.app/a/kr.co.hangulromerge.app/</loc></url>
   <url><loc>https://actparty.app/a/com.zohaib.aipdfdoctor/</loc></url>
   <url><loc>https://actparty.app/a/app.supplant.twa/</loc></url>
