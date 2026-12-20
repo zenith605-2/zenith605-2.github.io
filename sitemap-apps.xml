@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://actparty.app/a/com.vedcorp.campact/</loc></url>
   <url><loc>https://actparty.app/a/com.application.ukbrowser/</loc></url>
+  <url><loc>https://actparty.app/a/io.targetops.commitmatch/</loc></url>
+  <url><loc>https://actparty.app/a/com.vedcorp.campact/</loc></url>
   <url><loc>https://actparty.app/a/ch.miavavia.generationgold/</loc></url>
   <url><loc>https://actparty.app/a/com.khan2631.sumbisori.paid/</loc></url>
   <url><loc>https://actparty.app/a/com.khan2631.tugwar/</loc></url>
-  <url><loc>https://actparty.app/a/io.targetops.commitmatch/</loc></url>
   <url><loc>https://actparty.app/a/com.dalbeot.app/</loc></url>
   <url><loc>https://actparty.app/a/com.dewoon94.myband/</loc></url>
   <url><loc>https://actparty.app/a/com.jroadstudio.bookshelf/</loc></url>
@@ -23,8 +23,8 @@
   <url><loc>https://actparty.app/a/com.petersoft.easymedtracker/</loc></url>
   <url><loc>https://actparty.app/a/com.fastflow.ai/</loc></url>
   <url><loc>https://actparty.app/a/com.raewright.encore/</loc></url>
-  <url><loc>https://actparty.app/a/com.raewright.cuegoblin/</loc></url>
   <url><loc>https://actparty.app/a/com.raewright.gamevault/</loc></url>
+  <url><loc>https://actparty.app/a/com.raewright.cuegoblin/</loc></url>
   <url><loc>https://actparty.app/a/com.appsvanmia.glastonburytownguide/</loc></url>
   <url><loc>https://actparty.app/a/com.jbastrophotography.astrogonogo/</loc></url>
   <url><loc>https://actparty.app/a/com.moona.qrbookshelf/</loc></url>
@@ -67,8 +67,8 @@
   <url><loc>https://actparty.app/a/com.awillame.ragdolltime/</loc></url>
   <url><loc>https://actparty.app/a/io.github.god_is_my_judge.allowlist/</loc></url>
   <url><loc>https://actparty.app/a/com.micka.sicakfirsat/</loc></url>
-  <url><loc>https://actparty.app/a/kr.dot.tripbook/</loc></url>
   <url><loc>https://actparty.app/a/kr.dot.standscreen/</loc></url>
+  <url><loc>https://actparty.app/a/kr.dot.tripbook/</loc></url>
   <url><loc>https://actparty.app/a/org.worshipcompanion.app/</loc></url>
   <url><loc>https://actparty.app/a/com.captainstudio.dreamjournal/</loc></url>
   <url><loc>https://actparty.app/a/com.kyroinsights.kyroapp/</loc></url>
