@@ -649,10 +649,17 @@ def posts():
     읽으면 글쓴이 이름이 안 따라오고, 무엇보다 두 곳이 서로 다른 글 목록을
     보게 될 수 있다.
     """
-    rows = _rpc('community_list', {})
     # 목록 RPC 는 본문을 300자에서 자른다 — 미리보기 두 줄에 쓰는 값이라 그렇다.
     # 그대로 구우면 페이지마다 첫 문단만 남아서, 검색에 걸리게 하려던 본문이
-    # 통째로 빠진다. 글마다 한 번 더 부른다.
+    # 통째로 빠진다. 예전엔 글마다 community_post 를 한 번씩(200번) 불렀다 —
+    # 빌드가 하루 150번 돌아 하루 2.2만 호출이었다(2026-12-22). 이제 한 번에 받는다(v2_253).
+    try:
+        full = _rpc('community_posts_full', {})
+        if isinstance(full, list):
+            return [r for r in full if r]
+    except Exception:
+        pass
+    rows = _rpc('community_list', {})
     return [_rpc('community_post', {'p_id': r['id']}) or r for r in rows]
 
 
