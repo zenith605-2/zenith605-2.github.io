@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://actparty.app/a/com.escapetheplague.game/</loc></url>
-  <url><loc>https://actparty.app/a/com.raewright.encore/</loc></url>
-  <url><loc>https://actparty.app/a/com.raewright.gamevault/</loc></url>
-  <url><loc>https://actparty.app/a/com.raewright.cuegoblin/</loc></url>
   <url><loc>https://actparty.app/a/com.pulse.duo/</loc></url>
+  <url><loc>https://actparty.app/a/com.raewright.gamevault/</loc></url>
+  <url><loc>https://actparty.app/a/com.raewright.encore/</loc></url>
+  <url><loc>https://actparty.app/a/com.raewright.cuegoblin/</loc></url>
   <url><loc>https://actparty.app/a/io.targetops.commitmatch/</loc></url>
   <url><loc>https://actparty.app/a/com.khan2631.tugwar/</loc></url>
   <url><loc>https://actparty.app/a/de.magicnotesapp.folimira/</loc></url>
@@ -12,6 +11,7 @@
   <url><loc>https://actparty.app/a/io.cho.recipe/</loc></url>
   <url><loc>https://actparty.app/a/racing.psionis.app/</loc></url>
   <url><loc>https://actparty.app/a/ch.mingrone.avvioguida/</loc></url>
+  <url><loc>https://actparty.app/a/com.escapetheplague.game/</loc></url>
   <url><loc>https://actparty.app/a/sk.shareeverybit/</loc></url>
   <url><loc>https://actparty.app/a/com.fastflow.ai/</loc></url>
   <url><loc>https://actparty.app/a/com.midnightdeice.app/</loc></url>
@@ -135,10 +135,10 @@
   <url><loc>https://actparty.app/a/com.danbistudio.blackout/</loc></url>
   <url><loc>https://actparty.app/a/com.momkeeper.app/</loc></url>
   <url><loc>https://actparty.app/a/com.ncgames.hawkerheat/</loc></url>
-  <url><loc>https://actparty.app/a/com.zohaib.simplemoneymanager/</loc></url>
-  <url><loc>https://actparty.app/a/com.zohaib.quickreelmaker/</loc></url>
   <url><loc>https://actparty.app/a/com.zohaib.beautycamera/</loc></url>
+  <url><loc>https://actparty.app/a/com.zohaib.quickreelmaker/</loc></url>
   <url><loc>https://actparty.app/a/com.zohaib.dastan/</loc></url>
+  <url><loc>https://actparty.app/a/com.zohaib.simplemoneymanager/</loc></url>
   <url><loc>https://actparty.app/a/com.zohaib.testtayyar/</loc></url>
   <url><loc>https://actparty.app/a/com.zohaib.mindwise/</loc></url>
   <url><loc>https://actparty.app/a/com.olympusoverstuffed.game/</loc></url>
