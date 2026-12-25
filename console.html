@@ -49,8 +49,8 @@ import { signIn, myApps, myAppProgress, myExchanges, saveApp, setAppPublic,
          markTradeRead, watchTrade, myFeedbacks, mySentFeedbacks,
          replyFeedback, closeElapsed, sendTradeFeedback,
          supportMessages, sendSupportMessage,
-         supportMarkRead, watchSupport, setSetupStep, addExchange } from '/assets/api.js?v=127';
-import { t, applyDom, langPicker, wireLangPicker, LANG } from '/assets/i18n.js?v=127';
+         supportMarkRead, watchSupport, setSetupStep, addExchange } from '/assets/api.js?v=128';
+import { t, applyDom, langPicker, wireLangPicker, LANG } from '/assets/i18n.js?v=128';
 
 document.getElementById('langSlot').innerHTML = langPicker();
 applyDom();
@@ -1974,7 +1974,7 @@ function appForm(existing) {
       <label>${t('f_name')} <span class="req">${t('req')}</span></label>
       <input type="text" id="f_name" value="${esc(a.name || '')}">
 
-      <label>${t('f_desc')} <span class="muted">${t('optional_h')}</span></label>
+      <label>${t('f_desc')} ${a.id ? `<span class="muted">${t('optional_h')}</span>` : `<span class="req">${t('req')}</span>`}</label>
       <textarea id="f_desc" rows="2" maxlength="100">${esc(a.description || '')}</textarea>
 
       <label>${t('f_long')} <span class="muted">${t('optional_h')}</span></label>
@@ -2106,6 +2106,8 @@ function appForm(existing) {
     if (!name) { $('f_name').focus(); alert(t('need_name')); return; }
     const pkg = pkgFromUrl($('f_store').value) || pkgFromUrl($('f_optin').value) || null;
     if (!pkg) { $('f_optin').focus(); alert(t('need_optin')); return; }
+    // 새로 등록할 때만 필수 — 앱 등록 화면과 같은 규칙 (2026-12-25)
+    if (!a.id && !$('f_desc').value.trim()) { $('f_desc').focus(); alert(t('need_desc')); return; }
     ev.target.disabled = true;
     try {
       await saveApp({

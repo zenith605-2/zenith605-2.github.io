@@ -70,10 +70,68 @@ async function signInWithGoogleToken() {
   });
 }
 
-export async function signIn() {
+async function signInGoogle() {
   // 먼저 리디렉션 없는 방식을 시도한다. 안 되면 예전 방식으로.
   if (await signInWithGoogleToken()) return;
   return signInRedirect();
+}
+
+/** 로그인 창 — 구글 또는 이메일. 앱에서 이메일로 가입한 사람은 웹에 들어올 길이
+ *  없었다 (2026-12-25). 가입과 비밀번호 재설정은 앱에서 한다 — 재설정 메일이
+ *  앱을 여는 주소(actparty://reset)라 웹에서는 끝낼 수 없다. */
+export async function signIn() {
+  if (document.getElementById('loginBox')) return;
+  // 페이지가 쓰는 것과 같은 번역 모듈을 쓴다 (?v= 까지 같아야 한 벌만 받는다)
+  const { t } = await import('./i18n.js' + new URL(import.meta.url).search);
+  const back = document.activeElement;
+  const box = document.createElement('div');
+  box.id = 'loginBox';
+  box.style.cssText = 'position:fixed;inset:0;z-index:9998;background:rgba(0,0,0,.6);' +
+    'display:flex;align-items:center;justify-content:center;padding:16px';
+  const field = 'display:block;width:100%;box-sizing:border-box;height:48px;padding:0 12px;' +
+    'margin:4px 0 12px;font:inherit;font-size:16px;color:var(--ink100);' +
+    'background:var(--ink900);border:1px solid var(--ink600);border-radius:8px';
+  box.innerHTML =
+    `<div class="card" role="dialog" aria-modal="true" aria-labelledby="lgT" ` +
+      `style="max-width:380px;width:100%;padding:24px 20px">` +
+    `<h3 id="lgT" style="margin:0 0 16px">${t('sign_in')}</h3>` +
+    `<button type="button" id="lgG" class="btn" style="width:100%;min-height:48px;justify-content:center;text-align:center">${t('login_google')}</button>` +
+    `<p class="muted" style="text-align:center;margin:16px 0">${t('login_or')}</p>` +
+    `<form id="lgF">` +
+      `<label for="lgE">${t('login_email')}</label>` +
+      `<input id="lgE" type="email" autocomplete="username" required style="${field}">` +
+      `<label for="lgP">${t('login_pw')}</label>` +
+      `<input id="lgP" type="password" autocomplete="current-password" required style="${field}">` +
+      `<p id="lgM" class="hint bad" role="alert" style="margin:0 0 12px" hidden></p>` +
+      `<button type="submit" id="lgS" class="btn ghost" style="width:100%;min-height:48px;justify-content:center;text-align:center">${t('login_email_btn')}</button>` +
+    `</form>` +
+    `<p class="muted" style="margin:16px 0 0;font-size:13px">${t('login_note')}</p>` +
+    `<p style="margin:12px 0 0;text-align:center"><a href="#" id="lgX">${t('login_close')}</a></p></div>`;
+  document.body.appendChild(box);
+  const $ = (id) => box.querySelector('#' + id);
+  const msg = (m) => { $('lgM').textContent = m; $('lgM').hidden = !m; };
+  const onKey = (e) => { if (e.key === 'Escape') close(); };
+  const close = () => { document.removeEventListener('keydown', onKey); box.remove(); back?.focus?.(); };
+  document.addEventListener('keydown', onKey);
+  box.addEventListener('mousedown', (e) => { if (e.target === box) close(); });
+  $('lgX').onclick = (e) => { e.preventDefault(); close(); };
+  $('lgG').onclick = () => { close(); signInGoogle().catch((x) => alert(x.message || x)); };
+  $('lgF').onsubmit = async (e) => {
+    e.preventDefault();
+    msg('');
+    $('lgS').disabled = true;
+    try {
+      const { error } = await sb.auth.signInWithPassword({
+        email: $('lgE').value.trim(), password: $('lgP').value,
+      });
+      if (!error) return location.reload();
+      msg(error.code === 'invalid_credentials' ? t('login_bad')
+        : error.code === 'email_not_confirmed' ? t('login_unconfirmed')
+        : t('login_fail'));
+    } catch (_) { msg(t('login_fail')); }
+    $('lgS').disabled = false;
+  };
+  $('lgG').focus();
 }
 
 async function signInRedirect() {
