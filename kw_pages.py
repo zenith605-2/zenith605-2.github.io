@@ -195,6 +195,20 @@ PAGES = [
          table=(['', 'Paid service', 'Swap (ACT)'],
                 [['Cost', 'Paid', 'Free'], ['Testers', 'Strangers', 'Developers in the same spot'],
                  ['Record', 'Reported by the vendor', 'Daily opens, both sides'], ['Your part', 'None', 'Test their app']])),
+    # 12/27 자동완성 "closed testing google play console". 출처 answer/9845334(메뉴 경로·테스터·옵트인 링크), 14151465(12명·14일)
+    dict(path='/closed-testing-google-play-console.html', lang='en', alt=None,
+         title='Closed testing in Google Play Console — where it is and the 3 steps | ACT Party',
+         desc='Set up closed testing in Google Play Console: the menu path, adding testers by email list or Google Group, and the opt-in link, from Google\'s help pages.',
+         h1='Closed testing in Google Play Console', img='en_02_setup',
+         lines=['Closed testing is under Test and release > Testing > Closed testing.',
+                'Add testers by email list or Google Group, then roll out a release to the track.',
+                'Personal accounts created after November 13, 2023 need 12 testers opted in for 14 days in a row.'],
+         steps=['Closed testing page: click Manage track (or Create track)',
+                'Testers tab: add an email list or Google Groups, then Save changes',
+                'Roll out a release; once Published, share the opt-in link — each tester opts in'],
+         more=[('https://support.google.com/googleplay/android-developer/answer/9845334?hl=en', 'Google: Set up an open, closed, or internal test'),
+               ('https://support.google.com/googleplay/android-developer/answer/14151465?hl=en', 'Google: Testing requirements for new personal accounts'),
+               ('/guides/closed-test-setup.html', 'Every screen, in order')]),
 ]
 
 T = {
@@ -269,7 +283,7 @@ def render(p):
 <meta property="og:url" content="{SITE}{p['path']}">
 <meta property="og:image" content="{SITE}{img}">
 <meta property="og:type" content="article">
-<link rel="stylesheet" href="/assets/app.css?v=126">
+<link rel="stylesheet" href="/assets/app.css?v=129">
 {STYLE}
 </head>
 <body>
