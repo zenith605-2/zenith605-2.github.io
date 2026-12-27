@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://actparty.app/a/com.cheesecat.wallpaper/</loc></url>
-  <url><loc>https://actparty.app/a/com.feedkit.app/</loc></url>
   <url><loc>https://actparty.app/a/com.khan2631.tugwar/</loc></url>
+  <url><loc>https://actparty.app/a/com.feedkit.app/</loc></url>
+  <url><loc>https://actparty.app/a/com.cheesecat.wallpaper/</loc></url>
   <url><loc>https://actparty.app/a/com.wingpop.game/</loc></url>
   <url><loc>https://actparty.app/a/com.konek.marketplace/</loc></url>
   <url><loc>https://actparty.app/a/io.targetops.commitmatch/</loc></url>
   <url><loc>https://actparty.app/a/fr.quizorama.app/</loc></url>
   <url><loc>https://actparty.app/a/com.bugtothefeature.rigcam/</loc></url>
   <url><loc>https://actparty.app/a/de.magicnotesapp.folimira/</loc></url>
-  <url><loc>https://actparty.app/a/com.khan2631.dungeonbreaker/</loc></url>
   <url><loc>https://actparty.app/a/com.khan2631.sumbisori.paid/</loc></url>
+  <url><loc>https://actparty.app/a/com.khan2631.dungeonbreaker/</loc></url>
   <url><loc>https://actparty.app/a/com.dashgrit.lifeos/</loc></url>
   <url><loc>https://actparty.app/a/kr.dot.standscreen/</loc></url>
   <url><loc>https://actparty.app/a/com.familyvoice.app/</loc></url>
@@ -23,8 +23,8 @@
   <url><loc>https://actparty.app/a/com.qocop.jigakidaeri/</loc></url>
   <url><loc>https://actparty.app/a/kr.dot.wherepark/</loc></url>
   <url><loc>https://actparty.app/a/com.droidmodlab.diagnostics.play/</loc></url>
-  <url><loc>https://actparty.app/a/com.liststudio.app/</loc></url>
   <url><loc>https://actparty.app/a/com.khan2631.bossrush/</loc></url>
+  <url><loc>https://actparty.app/a/com.liststudio.app/</loc></url>
   <url><loc>https://actparty.app/a/io.cho.simplemirror/</loc></url>
   <url><loc>https://actparty.app/a/kr.dot.catchpet/</loc></url>
   <url><loc>https://actparty.app/a/com.konekstore.merchant/</loc></url>
@@ -149,11 +149,11 @@
   <url><loc>https://actparty.app/a/com.danbistudio.blackout/</loc></url>
   <url><loc>https://actparty.app/a/com.momkeeper.app/</loc></url>
   <url><loc>https://actparty.app/a/com.ncgames.hawkerheat/</loc></url>
-  <url><loc>https://actparty.app/a/com.zohaib.mindwise/</loc></url>
   <url><loc>https://actparty.app/a/com.zohaib.dastan/</loc></url>
-  <url><loc>https://actparty.app/a/com.zohaib.beautycamera/</loc></url>
   <url><loc>https://actparty.app/a/com.zohaib.quickreelmaker/</loc></url>
   <url><loc>https://actparty.app/a/com.zohaib.simplemoneymanager/</loc></url>
+  <url><loc>https://actparty.app/a/com.zohaib.beautycamera/</loc></url>
+  <url><loc>https://actparty.app/a/com.zohaib.mindwise/</loc></url>
   <url><loc>https://actparty.app/a/com.kolsah.kol_sah/</loc></url>
   <url><loc>https://actparty.app/a/app.mydayis.my_day_is/</loc></url>
   <url><loc>https://actparty.app/a/com.noober0x.roaminder/</loc></url>
@@ -171,10 +171,10 @@
   <url><loc>https://actparty.app/a/com.elokrypton.focusdiamond/</loc></url>
   <url><loc>https://actparty.app/a/com.eidoslab.notibox/</loc></url>
   <url><loc>https://actparty.app/a/com.nightapothecary.app/</loc></url>
-  <url><loc>https://actparty.app/a/com.galaxygridgames.lanepanic/</loc></url>
   <url><loc>https://actparty.app/a/com.galaxygridgames.odyssey/</loc></url>
-  <url><loc>https://actparty.app/a/com.budanoffgames.moleshift/</loc></url>
+  <url><loc>https://actparty.app/a/com.galaxygridgames.lanepanic/</loc></url>
   <url><loc>https://actparty.app/a/com.budanoffgames.paradoxlab/</loc></url>
+  <url><loc>https://actparty.app/a/com.budanoffgames.moleshift/</loc></url>
   <url><loc>https://actparty.app/a/com.hhplay.puzzlekingdom/</loc></url>
   <url><loc>https://actparty.app/a/com.ndcmlab.mintalk/</loc></url>
   <url><loc>https://actparty.app/a/com.informedministries.app/</loc></url>
