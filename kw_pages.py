@@ -101,7 +101,7 @@ PAGES = [
                ('https://support.google.com/googleplay/android-developer/answer/14151465?hl=ko', '구글: 새 개인 계정 테스트 요구사항'),
                ('/ko/closed-testing-14-days.html', '비공개 테스트 14일')]),
     # 12/22 자동완성 "비공개 테스트 검토 중". 출처 answer/9859751(게시 상태·최대 7일), 9859654(관리형 게시), 9845334(내부 테스트 검토)
-    dict(path='/ko/closed-test-in-review.html', lang='ko', alt=None,
+    dict(path='/ko/closed-test-in-review.html', lang='ko', alt='/closed-testing-review-time.html',
          title='비공개 테스트 검토 중 — 얼마나 걸리고 언제 테스터에게 나가나요? | ACT Party',
          desc='플레이 콘솔 비공개 테스트 "검토 중" 상태: 구글 고객센터 원문으로 확인한 검토 기간(최대 7일), 승인 뒤 게시 시점, 관리형 게시.',
          h1='비공개 테스트 검토 중', img='ko_04_today',
@@ -209,6 +209,22 @@ PAGES = [
          more=[('https://support.google.com/googleplay/android-developer/answer/9845334?hl=en', 'Google: Set up an open, closed, or internal test'),
                ('https://support.google.com/googleplay/android-developer/answer/14151465?hl=en', 'Google: Testing requirements for new personal accounts'),
                ('/guides/closed-test-setup.html', 'Every screen, in order')]),
+    # 12/27 자동완성 "google play console closed testing review time". 출처 answer/9859751(최대 7일·상태), 9859654(관리형 게시), 9845334(내부 테스트 검토) — 12/28 영어 원문 확인
+    dict(path='/closed-testing-review-time.html', lang='en', alt='/ko/closed-test-in-review.html',
+         title='Closed testing review time in Google Play Console — up to 7 days | ACT Party',
+         desc='How long a closed testing release stays "In review" in Google Play Console, when it goes out to testers, and what managed publishing changes, from Google\'s help pages.',
+         h1='Closed testing review time', img='en_04_today',
+         lines=['"In review" means Google is reviewing your update. For certain developer accounts, reviews can take up to 7 days, or longer in exceptional cases.',
+                'Without managed publishing, changes are published automatically once Google approves them. With it on, you publish approved changes yourself.',
+                'Internal tests might not be subject to standard Play policy or security reviews.'],
+         table=(['Status', 'Meaning (Google help)'],
+                [['Draft', 'Not on Google Play yet: not published, or rejected in review'],
+                 ['In review', 'Google is reviewing your update'],
+                 ['Ready to publish', 'Approved; waiting for you on the Managed publishing page'],
+                 ['Update rejected', 'Not policy compliant; fix and resubmit, or appeal']]),
+         more=[('https://support.google.com/googleplay/android-developer/answer/9859751?hl=en', 'Google: Publish your app'),
+               ('https://support.google.com/googleplay/android-developer/answer/9859654?hl=en', 'Google: Control when app changes are reviewed and published'),
+               ('/closed-testing-google-play-console.html', 'Closed testing in Google Play Console')]),
 ]
 
 T = {
