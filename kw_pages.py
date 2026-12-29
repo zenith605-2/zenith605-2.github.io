@@ -225,6 +225,20 @@ PAGES = [
          more=[('https://support.google.com/googleplay/android-developer/answer/9859751?hl=en', 'Google: Publish your app'),
                ('https://support.google.com/googleplay/android-developer/answer/9859654?hl=en', 'Google: Control when app changes are reviewed and published'),
                ('/closed-testing-google-play-console.html', 'Closed testing in Google Play Console')]),
+    # 11/27·12/29 자동완성 "google play testers group". 출처 answer/9845334(Google Groups 절, 12/29 영어 원문 확인)
+    dict(path='/google-play-testers-group.html', lang='en', alt=None,
+         title='Google Play testers group — add a Google Group to your closed test | ACT Party',
+         desc='Use a Google Group as the tester list for a Google Play closed test: which group addresses work, the size limit, and the join-then-opt-in order, from Google\'s help page.',
+         h1='Google Play testers group', img='en_02_setup',
+         lines=['A closed test can take testers by email list or by Google Group.',
+                'Only members of the group can join your test, and there is no limit to the group\'s size.',
+                'Testers join the group first, then open your opt-in link.'],
+         table=(['Group type', 'Address example'],
+                [['Personal group (groups.google.com)', 'yourgroupname@googlegroups.com'],
+                 ['Google Workspace group on your developer account\'s domain', 'yourgroupname@yourdomain.com']]),
+         more=[('https://support.google.com/googleplay/android-developer/answer/9845334?hl=en', 'Google: Set up an open, closed, or internal test'),
+               ('/guides/google-group.html', 'Testers see "Content unavailable"? Fix the group'),
+               ('/closed-testing-google-play-console.html', 'Closed testing in Google Play Console')]),
 ]
 
 T = {
