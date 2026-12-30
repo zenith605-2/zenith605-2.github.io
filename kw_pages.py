@@ -239,6 +239,22 @@ PAGES = [
          more=[('https://support.google.com/googleplay/android-developer/answer/9845334?hl=en', 'Google: Set up an open, closed, or internal test'),
                ('/guides/google-group.html', 'Testers see "Content unavailable"? Fix the group'),
                ('/closed-testing-google-play-console.html', 'Closed testing in Google Play Console')]),
+    # 12/30 자동완성 "google play personal vs organization account" (growth 2026-12-25 계정 유형 질문). 출처 answer/14151465·13634885·16260648 (12/30 영어 원문 확인). "조직 계정은 면제" 문장은 원문에 없어 쓰지 않음
+    dict(path='/google-play-personal-vs-organization-account.html', lang='en', alt=None,
+         title='Google Play personal vs organization account — which one, and the 12 testers rule | ACT Party',
+         desc='Personal or organization developer account on Google Play: who should pick which, the app types that must use an organization account, and which accounts the 12 testers for 14 days rule covers, from Google\'s help pages.',
+         h1='Google Play personal vs organization account', img='en_02_setup',
+         lines=['Google: choose a personal account if your account is for personal use, and an organization account for an organization or business.',
+                'The 12 testers opted in for 14 days in a row rule is written for personal accounts created after November 13, 2023.',
+                'A personal account can be converted to an organization account. An organization account can\'t be changed to an individual one.'],
+         table=(['', 'Personal', 'Organization'],
+                [['Who (Google help)', 'Personal use, e.g. a student, hobbyist, or amateur developer', 'An organization or business'],
+                 ['Must use it', '—', 'Financial products and services, health apps, apps approved to use VpnService, government apps'],
+                 ['Needs', '—', 'A D-U-N-S number (free to apply for through Dun & Bradstreet)'],
+                 ['Change type', 'Can convert to organization (fully verified account; wait at least 72 hours before submitting new apps)', 'Can\'t change to individual; create a new account and transfer apps']]),
+         more=[('https://support.google.com/googleplay/android-developer/answer/13634885?hl=en', 'Google: Choose a developer account type'),
+               ('https://support.google.com/googleplay/android-developer/answer/14151465?hl=en', 'Google: Testing requirements for new personal accounts'),
+               ('https://support.google.com/googleplay/android-developer/answer/16260648?hl=en', 'Google: Convert a personal account to an organization account')]),
 ]
 
 T = {
