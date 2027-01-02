@@ -255,6 +255,21 @@ PAGES = [
          more=[('https://support.google.com/googleplay/android-developer/answer/13634885?hl=en', 'Google: Choose a developer account type'),
                ('https://support.google.com/googleplay/android-developer/answer/14151465?hl=en', 'Google: Testing requirements for new personal accounts'),
                ('https://support.google.com/googleplay/android-developer/answer/16260648?hl=en', 'Google: Convert a personal account to an organization account')]),
+    # 01/02 자동완성 "closed testing meaning" (SEO_GAPS A 12/22). 출처 answer/9845334·14151465 (01/02 영어 원문 확인). 'Alpha' 는 9845334 에 없어 쓰지 않음
+    dict(path='/closed-testing-meaning.html', lang='en', alt=None,
+         title='Closed testing meaning — what a closed test is on Google Play | ACT Party',
+         desc='What closed testing means on Google Play: a test track for pre-release versions with testers you choose by email list or Google Group, how it differs from internal and open testing, and the 12 testers for 14 days rule, from Google\'s help pages.',
+         h1='Closed testing meaning', img='en_02_setup',
+         lines=['Closed testing is a Play Console test track for pre-release versions of your app, with testers you choose.',
+                'You add testers by email list or by Google Group. Testers need a Google Account or a Google Workspace account.',
+                'Personal accounts created after November 13, 2023 must run a closed test with at least 12 testers opted in for 14 days in a row before production.'],
+         table=(['Track', 'Who can join (Google help)', 'Limit (Google help)'],
+                [['Internal testing', 'Testers you quickly distribute a build to', 'Up to 100 testers per app'],
+                 ['Closed testing', 'Email lists or members of Google Groups you name', 'Up to 2,000 testers per email list; no limit on a Google Group'],
+                 ['Open testing', 'Anyone; the test version is visible on Google Play', 'Unlimited, or a limit of at least 1,000']]),
+         more=[('https://support.google.com/googleplay/android-developer/answer/9845334?hl=en', 'Google: Set up an open, closed, or internal test'),
+               ('https://support.google.com/googleplay/android-developer/answer/14151465?hl=en', 'Google: Testing requirements for new personal accounts'),
+               ('/closed-testing-vs-internal-testing.html', 'Closed vs internal testing')]),
 ]
 
 T = {
